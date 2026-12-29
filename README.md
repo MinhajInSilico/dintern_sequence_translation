@@ -22,4 +22,4 @@ The input is treated as the coding strand. Translation begins at the first AUG a
 Minhaj Kauser
 
 ## Sample Output
-![Output].(output.png)
+![Output](output.png)
